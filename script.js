@@ -3,7 +3,7 @@ console.log("Script 1 started");
 // Ask the user for how many numbers the dice has
 
 console.log(prompt("How many dice sides you want"));
-console.log(prompt("How many numbers of dices do you want"));)
+console.log(prompt("How many numbers of dices do you want"));
 
 //  Create  the roll the dice button
 
@@ -22,10 +22,10 @@ button.addEventListener("click", function() {
     for (let i = 0; i < numDice; i++) {
         results.push(Math.floor(Math.random() * 6) + 1))
     }
-    result.textContent = "Result " + result.join
+    result.textContent = "Result " + result.join(", ")
 });
 
-// Create the array to store the number the user asked\
+// Create the array to store the number the user asked
 
 // Make the user asked number appear on dice
 
