@@ -2,8 +2,8 @@ console.log("Script 1 started");
 
 // Ask the user for how many numbers the dice has
 
-console.log(prompt("How many dice sides you want"));
-console.log(prompt("How many numbers of dices do you want"));
+console.log(parseInt("How many dice sides you want"));
+console.log(parseInt("How many numbers of dices do you want"));
 
 //  Create  the roll the dice button
 
@@ -16,21 +16,20 @@ button.addEventListener("click", function() {
     let randomNumber = Math.floor(Math.random() * 6) + 1;
     result.textContent = "Result " + randomNumber;
     let results = []
+});
 
     // Ai use to create the for loop
 
     for (let i = 0; i < numDice; i++) {
-        results.push(Math.floor(Math.random() * 6) + 1))
-    }
+        results.push(Math.floor(Math.random() * 6) + 1)
     result.textContent = "Result " + result.join(", ")
-});
+};
 
 // Create the array to store the number the user asked
 
 // Make the user asked number appear on dice
 
 // Make the dice extend to the user asked number
-
 
 
 
