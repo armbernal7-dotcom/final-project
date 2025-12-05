@@ -13,16 +13,15 @@ let result = document.getElementById("result");
 // Create the random numbers for the dice when clicked
 
 button.addEventListener("click", function() {
-    let randomNumber = Math.floor(Math.random() * 6) + 1;
+    let randomNumber = Math.floor(Math.random() * numSides) + 1;
     result.textContent = "Result " + randomNumber;
-    let results = []
 
     // Ai use to create the for loop
-
+    let results = [];
     for (let i = 0; i < numDice; i++) {
-        let oneRoll = results.push (Math.floor(Math.random() * numSides) + 1);
-    result.textContent = "Result " + results.join(", ");
+        results.push(speceficNumber);
     };
+    result.textContent = "Result " + results.join(", ");
 });
 
 // Create the array to store the number the user asked
