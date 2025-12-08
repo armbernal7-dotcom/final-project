@@ -19,7 +19,7 @@ button.addEventListener("click", function() {
     // Ai use to create the for loop
     let results = [];
     for (let i = 0; i < numDice; i++) {
-        results.push(speceficNumber);
+        results.push(specificNumber);
     };
     result.textContent = "Result " + results.join(", ");
 });
